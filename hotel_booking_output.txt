@@ -1,0 +1,102 @@
+Hotel Booking Management System
+Output:
+Enter your username: Harry
+Welcome, Harry!
+
+What would you like to do?
+1. View Available Hotels
+2. Book a Room
+3. View Booking History
+4. Cancel a Booking
+5. Exit
+Enter your choice (1-5): 1
+
+Available Hotels & Rooms:
+1: Grand Hotel -> Single, Double, Suite
+2: Sea View Resort -> Single, Double
+3: Mountain Inn -> Single, Suite
+4: City Lodge -> Double, Suite
+
+What would you like to do?
+1. View Available Hotels
+2. Book a Room
+3. View Booking History
+4. Cancel a Booking
+5. Exit
+Enter your choice (1-5): 2
+
+Available Hotels & Rooms:
+1: Grand Hotel -> Single, Double, Suite
+2: Sea View Resort -> Single, Double
+3: Mountain Inn -> Single, Suite
+4: City Lodge -> Double, Suite
+Enter Hotel ID to book: 2
+Enter Room Type to book: Double
+✅ Room booked successfully.
+
+What would you like to do?
+1. View Available Hotels
+2. Book a Room
+3. View Booking History
+4. Cancel a Booking
+5. Exit
+Enter your choice (1-5): 2
+
+Available Hotels & Rooms:
+1: Grand Hotel -> Single, Double, Suite
+2: Sea View Resort -> Single, Double
+3: Mountain Inn -> Single, Suite
+4: City Lodge -> Double, Suite
+Enter Hotel ID to book: 3
+Enter Room Type to book: Single
+✅ Room booked successfully.
+
+What would you like to do?
+1. View Available Hotels
+2. Book a Room
+3. View Booking History
+4. Cancel a Booking
+5. Exit
+Enter your choice (1-5): 2
+
+Available Hotels & Rooms:
+1: Grand Hotel -> Single, Double, Suite
+2: Sea View Resort -> Single, Double
+3: Mountain Inn -> Single, Suite
+4: City Lodge -> Double, Suite
+Enter Hotel ID to book: 1
+Enter Room Type to book: Suite
+✅ Room booked successfully.
+
+What would you like to do?
+1. View Available Hotels
+2. Book a Room
+3. View Booking History
+4. Cancel a Booking
+5. Exit
+Enter your choice (1-5): 3
+[9] Grand Hotel - Suite - 2025-10-31 10:08:56 - Confirmed
+[8] Mountain Inn - Single - 2025-10-31 10:08:36 - Confirmed
+[7] Sea View Resort - Double - 2025-10-31 10:08:23 - Confirmed
+
+What would you like to do?
+1. View Available Hotels
+2. Book a Room
+3. View Booking History
+4. Cancel a Booking
+5. Exit
+Enter your choice (1-5): 4
+[9] Grand Hotel - Suite - 2025-10-31 10:08:56 - Confirmed
+[8] Mountain Inn - Single - 2025-10-31 10:08:36 - Confirmed
+[7] Sea View Resort - Double - 2025-10-31 10:08:23 - Confirmed
+Enter booking ID to cancel: 7
+❌ Booking cancelled.
+
+What would you like to do?
+1. View Available Hotels
+2. Book a Room
+3. View Booking History
+4. Cancel a Booking
+5. Exit
+Enter your choice (1-5): 5
+Goodbye!
